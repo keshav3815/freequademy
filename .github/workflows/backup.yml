@@ -26,7 +26,7 @@ jobs:
     # Without it the job is skipped instead of failing.
     if: ${{ vars.BACKUP_ENABLED == 'true' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: supabase/setup-cli@v1
         with:
           version: 2.100.1

@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 60
     if: ${{ vars.BACKUP_ENABLED == 'true' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Fetch the latest successful backup
         env:
           GH_TOKEN: ${{ github.token }}
