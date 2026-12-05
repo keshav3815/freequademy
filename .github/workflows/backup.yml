@@ -27,7 +27,7 @@ jobs:
     if: ${{ vars.BACKUP_ENABLED == 'true' }}
     steps:
       - uses: actions/checkout@v4
-      - uses: supabase/setup-cli@v1
+      - uses: supabase/setup-cli@v3
         with:
           version: 2.100.1
       - name: Back up and encrypt
