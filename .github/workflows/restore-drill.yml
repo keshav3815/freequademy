@@ -41,7 +41,7 @@ jobs:
       - name: Remove key
         if: always()
         run: rm -f "$RUNNER_TEMP/backup-key.pem"
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: restore-drill-report
